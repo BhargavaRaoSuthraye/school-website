@@ -1,0 +1,664 @@
+School  Website  Platform  Product  Requirements  Document  
+Version  1.0  
+Date  April  30,  2026  
+Status  Draft  
+Owner  Product  Team  
+Prepared  For  
+International  School  of  Hyderabad  (ISH)  —  Reference  Project  
+  1.  Executive  Summary  
+This  document  outlines  the  product  requirements  for  a  School  Website  Platform  —  a  
+comprehensive
+ 
+content
+ 
+management
+ 
+and
+ 
+public-facing
+ 
+web
+ 
+solution
+ 
+designed
+ 
+for
+ 
+educational
+ 
+institutions.
+ 
+The
+ 
+platform
+ 
+enables
+ 
+school
+ 
+administrators
+ 
+to
+ 
+manage
+ 
+and
+ 
+publish
+ 
+all
+ 
+school-related
+ 
+information,
+ 
+while
+ 
+providing
+ 
+a
+ 
+seamless
+ 
+browsing
+ 
+experience
+ 
+for
+ 
+parents,
+ 
+students,
+ 
+and
+ 
+the
+ 
+general
+ 
+public.
+ The  platform  is  inspired  by  real-world  international  school  websites  (such  as  ISH  —  International  
+School
+ 
+of
+ 
+Hyderabad)
+ 
+and
+ 
+is
+ 
+designed
+ 
+to
+ 
+replace
+ 
+manual,
+ 
+fragmented
+ 
+content
+ 
+management
+ 
+with
+ 
+a
+ 
+unified,
+ 
+easy-to-use
+ 
+admin
+ 
+system.
+ 
+The
+ 
+platform
+ 
+will
+ 
+serve
+ 
+two
+ 
+primary
+ 
+user
+ 
+groups:
+ 
+Admins
+ 
+(school
+ 
+staff
+ 
+who
+ 
+manage
+ 
+content)
+ 
+and
+ 
+Guest
+ 
+Users
+ 
+(parents,
+ 
+prospective
+ 
+families,
+ 
+and
+ 
+the
+ 
+public
+ 
+who
+ 
+consume
+ 
+content).
+ 
+  2.  Goals  &  Objectives  
+2.1  Business  Goals  
+●  Provide  schools  with  a  professional,  branded  web  presence  without  requiring  technical  
+expertise.
+ ●  Streamline  content  updates  —  from  announcements  to  academic  documents  —  through  
+a
+ 
+single
+ 
+admin
+ 
+interface.
+ ●  Improve  parent  and  student  engagement  through  timely,  accessible  communication.  ●  Support  multi-admin  collaboration,  allowing  teachers  and  staff  to  contribute  content.  
+2.2  Success  Metrics  
+●  Admin  content  update  time  reduced  by  70%  compared  to  manual  HTML  editing.  ●  95%+  uptime  for  the  public-facing  website.  ●  Guest  users  can  find  any  page  in  3  clicks  or  fewer.  ●  Mobile  responsiveness  across  99%  of  pages.  
+
+  3.  Users  &  Personas  
+3.1  Admin  Users  Admin  users  are  school  staff  members  —  including  principal,  academic  coordinators,  teachers,  
+and
+ 
+administrative
+ 
+personnel
+ 
+—
+ 
+who
+ 
+are
+ 
+responsible
+ 
+for
+ 
+managing
+ 
+website
+ 
+content.
+ 
+They
+ 
+log
+ 
+in
+ 
+via
+ 
+a
+ 
+secure
+ 
+admin
+ 
+portal
+ 
+and
+ 
+have
+ 
+role-based
+ 
+access
+ 
+to
+ 
+various
+ 
+content
+ 
+modules.
+ 
+3.2  Guest  Users  Guest  users  are  unauthenticated  visitors  —  parents,  prospective  students,  alumni,  and  the  
+general
+ 
+public.
+ 
+They
+ 
+access
+ 
+the
+ 
+public-facing
+ 
+website
+ 
+to
+ 
+find
+ 
+school
+ 
+information,
+ 
+download
+ 
+documents,
+ 
+view
+ 
+announcements,
+ 
+and
+ 
+contact
+ 
+the
+ 
+school.
+ 
+No
+ 
+login
+ 
+is
+ 
+required
+ 
+for
+ 
+any
+ 
+guest-facing
+ 
+feature.
+ 
+  4.  Scope  &  Feature  Overview  
+The  platform  consists  of  two  primary  surfaces:  
+●  Admin  Portal:  A  secure,  login-protected  content  management  interface.  ●  Public  Website:  A  publicly  accessible,  mobile-friendly  website  rendered  from  
+admin-managed
+ 
+content.
+ 
+Feature  Area  Admin  Capabilities  
+Guest  Capabilities  
+Site  Structure  
+Manage  sections  and  pages  
+Navigate  all  pages  
+School  Info  
+Edit  vision,  mission,  principal  message  
+View  school  profile  
+Announcements  
+Create/update  events,  notices  
+Read  announcements  
+Staff  Directory  
+Add/edit  staff  profiles  
+Browse  staff  directory  
+Academics  
+Upload  syllabus,  timetables,  results  
+Download  documents  
+Gallery  Upload  photos  and  videos  Browse  gallery  
+Homepage  
+Customize  banner,  highlights  
+View  homepage  
+Contact  
+Set  address,  phone,  email,  map  
+View  &  use  contact  info  
+
+User  Management  
+Invite  other  admins  N/A  
+  5.  Functional  Requirements  —  Admin  Portal  
+5.1  Site  Structure  Management  Admins  can  define  and  organize  the  top-level  navigation  of  the  website.  This  includes  creating,  
+renaming,
+ 
+reordering,
+ 
+and
+ 
+hiding
+ 
+sections.
+ 
+Sections  Management  
+●  Create  named  sections  (e.g.,  Home,  About  Us,  Academics,  Admissions,  Life  @  School,  
+Gallery,
+ 
+Contact).
+ ●  Set  visibility:  published  or  draft/hidden.  ●  Reorder  sections  via  drag-and-drop  to  control  navigation  menu  order.  ●  Soft-delete  sections  (archived,  not  permanently  removed).  
+Pages  Management  
+●  Add  pages  under  any  section  with:  title,  slug  (URL  path),  meta  description,  and  hero  
+image.
+ ●  Rich-text  content  editor  (WYSIWYG)  supporting  headings,  paragraphs,  bullet  lists,  
+bold/italic,
+ 
+and
+ 
+hyperlinks.
+ ●  Attach  documents  (PDFs,  DOCX)  to  any  page  for  download.  ●  Upload  and  embed  images  within  page  content.  ●  Set  page  display  order  within  a  section.  ●  Publish,  unpublish,  or  schedule  pages  for  future  publication.  
+5.2  School  Information  Management  
+●  Edit  and  save  school  Vision  statement.  ●  Edit  and  save  school  Mission  statement.  ●  Add/update  Principal's  Message  with  a  profile  photo.  ●  Set  key  statistics  (e.g.,  student-to-teacher  ratio,  campus  size,  nationalities  represented)  
+for
+ 
+display
+ 
+on
+ 
+the
+ 
+homepage.
+ ●  Manage  accreditation  logos  and  partner  institution  references.  
+5.3  Announcements  &  Notices  
+●  Create  announcements  with:  title,  body  text,  category  (Event  /  Holiday  /  Exam  /  Circular  /  
+General),
+ 
+start
+ 
+date,
+ 
+and
+ 
+optional
+ 
+end
+ 
+date.
+ ●  Attach  documents  or  images  to  announcements.  ●  Publish  immediately  or  schedule  for  a  future  date.  ●  Mark  announcements  as  pinned  (always  shown  at  top).  ●  Archive  expired  announcements  automatically  after  their  end  date.  
+
+●  Manage  a  school  calendar  view:  add  events  with  date,  time,  and  description.  
+5.4  Staff  Management  
+●  Add  staff  profiles  with:  full  name,  designation/title,  department,  subject(s)  taught,  profile  
+photo,
+ 
+and
+ 
+a
+ 
+short
+ 
+bio.
+ ●  Organize  staff  by  department  (e.g.,  Primary  School,  Middle  School,  High  School,  
+Administration).
+ ●  Set  display  order  within  each  department.  ●  Mark  staff  as  active  or  inactive  (inactive  profiles  are  hidden  from  public  view).  ●  Bulk  import  staff  via  CSV  (name,  designation,  department).  
+5.5  Student-Related  Content  
+●  Upload  timetables  per  grade  level  (PDF  or  structured  input).  ●  Upload  syllabus  documents  per  grade  and  subject.  ●  Publish  exam  schedules  with  date,  time,  grade,  and  subject.  ●  Upload  result  documents  (accessible  to  all  guests  or  optionally  restricted).  ●  Organize  academic  documents  by  academic  year  for  easy  archival.  
+5.6  Homepage  Customization  
+●  Manage  a  rotating  hero/banner  image  carousel:  upload  images,  set  captions,  set  display  
+order.
+ ●  Enable  or  disable  featured  sections  on  the  homepage  (e.g.,  Latest  News,  Upcoming  
+Events,
+ 
+Quick
+ 
+Stats,
+ 
+Principal's
+ 
+Message).
+ ●  Configure  highlighted  stat  cards  (values  and  labels  like  '7:1  Student-Teacher  Ratio').  ●  Pin  up  to  3  featured  news  or  announcements  on  the  homepage.  
+5.7  Gallery  Management  
+●  Create  albums  with  a  title,  description,  date,  and  cover  photo.  ●  Upload  multiple  photos  per  album  (JPG,  PNG,  WebP).  Support  bulk  upload.  ●  Embed  YouTube/Vimeo  video  links  per  album.  ●  Set  albums  as  featured  (shown  on  homepage  gallery  widget).  ●  Reorder  photos  within  albums.  ●  Delete  individual  photos  or  entire  albums.  
+5.8  Contact  Information  Management  
+●  Set  primary  address,  phone  number(s),  email  address(es),  and  fax  (optional).  ●  Embed  a  Google  Maps  location  pin  by  entering  coordinates  or  a  Maps  URL.  ●  Add  office  hours.  ●  Configure  a  contact  form  with  custom  fields  (name,  email,  subject,  message).  Form  
+submissions
+ 
+are
+ 
+delivered
+ 
+to
+ 
+a
+ 
+configured
+ 
+admin
+ 
+email.
+ 
+
+5.9  Admin  User  Management  
+●  Super  Admin  can  invite  other  admins  by  email.  ●  Assign  roles:  Super  Admin  (full  access)  or  Section  Admin  (access  to  specific  modules  
+only).
+ ●  Revoke  access  for  any  admin.  ●  View  an  activity  log  showing  which  admin  made  which  change  and  when.  
+5.10  Content  Display  Order  
+●  All  content  lists  (pages,  staff,  gallery  albums,  announcements)  support  manual  
+reordering
+ 
+via
+ 
+drag-and-drop
+ 
+within
+ 
+the
+ 
+admin.
+ ●  Display  order  set  in  admin  is  directly  reflected  on  the  public  website.  
+  6.  Functional  Requirements  —  Public  Website  
+6.1  Navigation  &  Pages  
+●  Public  website  reflects  the  section  and  page  structure  set  by  admins.  ●  Top  navigation  bar  with  all  published  sections  and  their  sub-pages  as  dropdowns.  ●  Responsive  mobile  navigation  (hamburger  menu).  ●  Breadcrumb  navigation  on  inner  pages.  
+6.2  Announcements  &  Notices  
+●  Dedicated  Announcements  page  listing  all  active  announcements  in  reverse  
+chronological
+ 
+order.
+ ●  Filter  by  category  (Events,  Exams,  Holidays,  Circulars).  ●  Pinned  announcements  appear  at  the  top  of  the  list.  ●  School  calendar  view  showing  upcoming  events.  
+6.3  Staff  &  Academic  Information  
+●  Staff  Directory  page  displaying  staff  cards  with  photo,  name,  designation,  and  
+department.
+ ●  Filter/browse  by  department.  ●  Academics  section  with  organized  pages  for  syllabus,  timetable,  results,  and  exam  
+schedules.
+ ●  Clear  download  buttons  for  all  attached  documents  (PDF,  DOCX).  
+6.4  Gallery  
+●  Photo  and  video  gallery  organized  by  albums.  ●  Lightbox  viewer  for  photos  (full-screen  viewing  with  prev/next  navigation).  ●  Embedded  video  player  for  YouTube/Vimeo  links.  
+
+6.5  Contact  
+●  Contact  page  showing  address,  phone,  email,  office  hours,  and  embedded  map.  ●  Contact  form  for  general  inquiries,  with  email  confirmation  to  the  sender.  
+6.6  Document  Downloads  
+●  All  documents  attached  to  pages  or  announcements  are  downloadable.  ●  Document  links  display  file  type  and  size  before  download.  ●  No  login  required  for  any  guest  download.  
+  7.  Non-Functional  Requirements  
+Category  Requirement  Target  
+Performance  
+Page  load  time  (public)  
+<  3  seconds  on  4G  
+Performance  Admin  dashboard  load  <  2  seconds  
+Availability  Platform  uptime  99.5%  monthly  SLA  
+Security  Admin  authentication  Email  +  password  +  2FA  option  
+Security  Data  encryption  HTTPS  (TLS  1.2+)  throughout  
+Scalability  
+Concurrent  guest  users  
+Support  500+  simultaneous  
+Accessibility  
+Web  accessibility  standard  
+WCAG  2.1  AA  compliance  
+Mobile  
+Responsive  design  breakpoints  
+Mobile,  Tablet,  Desktop  
+SEO  On-page  SEO  
+Meta  title,  description,  OG  tags  per  page  
+Storage  Media  uploads  Up  to  5GB  included;  expandable  
+Browser  Support  
+Supported  browsers  
+Chrome,  Firefox,  Safari,  Edge  (latest  2  versions)  
+  8.  Information  Architecture  
+The  public  website  follows  a  two-level  hierarchy:  Sections  (top-level  nav)  contain  Pages.  The  
+suggested
+ 
+default
+ 
+structure,
+ 
+which
+ 
+admins
+ 
+can
+ 
+modify:
+ 
+
+●  Home  —  Banner,  highlights,  latest  news,  stats,  principal  message  ●  About  Us  —  Vision  &  Mission,  History,  Accreditations,  Principal's  Message  ●  Academics  —  Curriculum  overview,  Syllabus,  Timetable,  Exam  Schedule  ●  Admissions  —  Enrollment  process,  Requirements,  Fees,  Contact  for  Admissions  ●  Life  @  School  —  Co-curricular,  Sports,  Clubs,  Student  Council  ●  Gallery  —  Photo  albums,  Videos  ●  News  &  Announcements  —  Events,  Circulars,  Holidays  ●  Contact  —  Address,  Map,  Phone,  Email,  Contact  Form  
+  9.  Core  Data  Entities  
+Entity  Key  Attributes  Notes  
+Section  id,  name,  slug,  order,  visibility  
+Top-level  nav  grouping  
+Page  
+id,  section_id,  title,  slug,  body,  order,  status,  published_at  
+Rich  content  +  docs  
+Announcement  
+id,  title,  body,  category,  start_date,  end_date,  pinned,  attachments  
+Events,  notices,  circulars  
+Staff  
+id,  name,  designation,  department,  photo,  bio,  order,  active  
+Faculty  &  admin  staff  
+AcademicDoc  
+id,  type,  grade,  subject,  academic_year,  file_url  
+Syllabus,  results,  timetable  
+Album  
+id,  title,  description,  date,  cover_photo,  featured  
+Gallery  album  
+Media  id,  album_id,  url,  type  (photo/video),  order  
+Photos  and  video  embeds  
+SchoolInfo  
+vision,  mission,  principal_message,  principal_photo,  stats  (JSON)  
+Singleton  record  
+ContactInfo  address,  phone,  email,  map_url,  office_hours  Singleton  record  
+AdminUser  id,  email,  name,  role,  invited_by,  last_active  Platform  users  
+ActivityLog  
+id,  admin_id,  action,  entity_type,  entity_id,  timestamp  
+Audit  trail  
+  10.  Admin  Portal  —  UX  Guidelines  
+
+The  admin  portal  should  prioritize  ease  of  use  for  non-technical  staff.  Key  UX  principles:  
+●  Sidebar  navigation  grouping  modules  by  category  (Content,  School  Info,  Media,  
+Settings,
+ 
+Users).
+ ●  Dashboard  home  showing:  pending  drafts,  upcoming  events,  recent  activity  log,  and  
+quick-add
+ 
+shortcuts.
+ ●  All  list  views  must  support  search,  sort,  and  pagination.  ●  Confirmation  dialogs  before  any  delete  operation.  ●  Auto-save  drafts  every  60  seconds  in  the  rich  text  editor.  ●  Inline  form  validation  with  clear  error  messages.  ●  Mobile-accessible  admin  panel  (basic  operations  like  posting  announcements  must  work  
+on
+ 
+phone).
+ 
+  11.  Out  of  Scope  (v1.0)  
+The  following  features  are  explicitly  excluded  from  v1.0  to  maintain  scope:  
+●  Student/parent  login  portal  or  online  fee  payment.  ●  Learning  Management  System  (LMS)  or  assignment  submission.  ●  Live  chat  or  messaging  between  parents  and  teachers.  ●  Multilingual  /  multi-language  support.  ●  Custom  domain  email  hosting.  ●  Mobile  app  (iOS/Android)  for  parents  or  students.  ●  Integration  with  third-party  ERP  or  school  management  software.  
+  12.  Suggested  Delivery  Milestones  
+Phase  Scope  
+Target  Timeline  
+Phase  1  —  Foundation  
+Auth,  site  structure,  pages,  school  info,  contact  
+Weeks  1–4  
+Phase  2  —  Content  
+Announcements,  staff,  academic  docs,  gallery  
+Weeks  5–8  
+Phase  3  —  Homepage  &  Polish  
+Homepage  customization,  SEO,  responsive  QA  
+Weeks  9–10  
+Phase  4  —  Admin  UX  
+User  management,  activity  log,  bulk  ops,  auto-save  
+Weeks  11–12  
+Phase  5  —  Launch  Prep  
+Performance  testing,  accessibility  audit,  UAT  
+Weeks  13–14  
+
+  13.  Appendix  —  Reference  
+This  PRD  was  developed  with  reference  to  the  International  School  of  Hyderabad  (ISH)  website.  
+Key
+ 
+observed
+ 
+attributes
+ 
+incorporated
+ 
+into
+ 
+requirements:
+ 
+●  ISH  features  a  stat  bar  (student-teacher  ratio,  nationalities,  campus  size)  —  modeled  in  
+the
+ 
+Homepage
+ 
+Customization
+ 
+module
+ 
+(Section
+ 
+5.6).
+ ●  ISH  uses  section  navigation:  Home,  About  ISH,  Who  We  Are,  Academics,  Admissions,  
+Life
+ 
+@
+ 
+ISH,
+ 
+Careers
+ 
+—
+ 
+modeled
+ 
+in
+ 
+the
+ 
+Site
+ 
+Structure
+ 
+module
+ 
+(Section
+ 
+5.1).
+ ●  ISH  displays  accreditation  logos  (IB  Diploma,  Cambridge  IGCSE,  NEASC)  —  modeled  in  
+the
+ 
+School
+ 
+Information
+ 
+module
+ 
+(Section
+ 
+5.2).
+ ●  ISH  has  a  school  calendar  with  upcoming  events  —  modeled  in  the  Announcements  
+module
+ 
+(Section
+ 
+5.3).
+ ●  ISH  embeds  social  media  links  (Instagram,  LinkedIn,  Facebook)  —  recommended  as  a  
+v1.5
+ 
+enhancement.
+ 
+END  OF  DOCUMENT   
